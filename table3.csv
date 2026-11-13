@@ -1,0 +1,21 @@
+Parameter (row label as printed),Sample 1,Sample 2,Sample 3,Sample 4
+Building Height (m),36.21781,76.55,61.23958,51.90609
+Number of Storys,11,6,7,5
+Story Height (m),3.91272,3.40562,2.6579,3.35902
+Wall Thickness (m),0.16088,0.5326,0.38316,0.45603
+Material Density (kg/m³),701.6804,496.9688,467.4328,557.7363
+Modulus of Elasticity (Pa),9.85E + 09,1.14E + 10,1.37E + 10,9.06E + 09
+Damping Coefficient,0.02285,0.03804,0.01479,0.05187
+Damping Ratio per Story,0.0332,0.02278,0.04835,0.03449
+Floor Mass (kg),74798.29,19779.63,77220.55,29065.37
+Natural Frequency (Hz),6.47606,7.36455,4.99899,3.67033
+Peak Ground Acceleration (g),0.24833,0.2076,0.35973,0.2887
+Spectral Acceleration (m/s²),2.70666,2.51013,3.1417,3.13824
+Lateral Load Resisting Ratio,0.47871,0.28382,0.37719,0.78881
+Inter-Story Drift (m),Timber Pegs,Hybrid Connectors,Hybrid Connectors,Timber Pegs
+Roof Displacement (m),Pile,Pile,Pile,Pile
+Building Height (m),Hip,Hip,Gable,Hip
+Number of Storys,Shear Wall,Moment Frame,Shear Wall,Moment Frame
+Story Height (m),Symmetric,Asymmetric,Symmetric,Asymmetric
+Wall Thickness (m),0.00246,0.00602,0.00492,0.00729
+Material Density (kg/m³),0.02655,0.03641,0.03649,0.03525
