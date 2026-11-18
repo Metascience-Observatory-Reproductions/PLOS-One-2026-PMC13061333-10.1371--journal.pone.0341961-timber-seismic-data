@@ -33,6 +33,8 @@ What the paper says about the data:
 One program regenerates every cell:
 
 ```python
+import numpy as np
+
 np.random.seed(42)
 N = 4000
 BH   = np.random.uniform(10, 80, N)             # Building_Height
