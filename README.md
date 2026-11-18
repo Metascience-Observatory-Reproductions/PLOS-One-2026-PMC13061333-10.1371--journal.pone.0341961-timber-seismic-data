@@ -12,6 +12,10 @@ Wei D., Ding Y., Zhou F., Zhang X. "AI-assisted optimization design of seismic p
 [doi:10.1371/journal.pone.0341961](https://doi.org/10.1371/journal.pone.0341961) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC13061333).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The paper proposes a gradient-boosted random-forest model tuned by a "Scalable Cheetah Optimizer" to predict "inter-story drift and roof displacement" of timber buildings. Its data are the S1 File, `pone.0341961.s001.xlsx`, one sheet (`Timber_Seismic_Performance_Data`) of 4,000 rows. `timber_seismic_performance_data.csv` is that sheet transcribed, with a `Sheet_Row` column added; `table3.csv` is the paper's Table 3.
@@ -189,7 +193,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding statement). "The author(s) received no specific funding for this work."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
